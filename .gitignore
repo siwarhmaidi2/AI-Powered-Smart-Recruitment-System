@@ -1,0 +1,46 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Dependencies (pip, etc.)
+*.pyc
+__pycache__/
+*.egg-info/
+
+# Environnements virtuels spécifiques
+/.venv
+
+videos/
+.mp4
+
+# =========================
+# Large datasets
+# =========================
+*Online_Courses*.csv
+*hr_interview_questions_dataset*.json
+
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Models & weights
+model/
+*.pt
+*.gguf
+*.bin
+
+# Vector databases
+chroma_db/
+
+# Data / CV files
+cv/
+cv_pages/
+*.pdf
+*.jpg
+*.png
+
+# Outputs
+results*.jpg
+ocr_results/
+detected_sections.json
